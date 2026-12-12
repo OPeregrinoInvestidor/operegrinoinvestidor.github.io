@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://operegrinoinvestidor.github.io/planejadorfinanceiro/sitemap.xml
